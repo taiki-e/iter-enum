@@ -1,34 +1,27 @@
 [package]
 name = "iterator-enum"
-version = "0.2.2"
+version = "0.2.3"
 authors = ["Taiki Endo <te316e89@gmail.com>"]
 edition = "2018"
 license = "Apache-2.0 OR MIT"
-repository = "https://github.com/taiki-e/iterator-enum"
-homepage = "https://github.com/taiki-e/iterator-enum"
-documentation = "https://docs.rs/iterator-enum"
-keywords = ["iterator", "derive", "enum"]
-categories = ["rust-patterns"]
-readme = "README.md"
+repository = "https://github.com/taiki-e/iter-enum"
 description = """
-#[derive(Iterator, DoubleEndedIterator, ExactSizeIterator, Extend)] for enums.
+This crate renamed to `iter-enum` - use `iter-enum` crate (https://crates.io/crates/iter-enum)
 """
+
+[badges]
+maintenance = { status = "deprecated" }
 
 [workspace]
 
-[lib]
-proc-macro = true
-
 [features]
 # #[derive(TrustedLen)]
-trusted_len = []
+trusted_len = ["iter-enum/trusted_len"]
 # #[derive(ParallelIterator, IndexedParallelIterator, ParallelExtend)]
-rayon = []
+rayon = ["iter-enum/rayon"]
 
 [dependencies]
-derive_utils = "0.9"
-quote = "1.0"
-syn = "1.0"
+iter-enum = "0.2"
 
 [dev-dependencies]
 rayon_crate = { version = "1.2", package = "rayon" }

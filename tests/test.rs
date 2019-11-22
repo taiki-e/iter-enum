@@ -2,7 +2,7 @@
 #![cfg_attr(feature = "trusted_len", feature(trusted_len))]
 #![warn(unsafe_code)]
 #![warn(rust_2018_idioms)]
-#![allow(dead_code)]
+#![allow(dead_code, deprecated)]
 
 #[cfg(feature = "rayon")]
 extern crate rayon_crate as rayon;
